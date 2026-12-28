@@ -1,0 +1,45 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "cand_01",
+      "facts": {
+        "related_internship": "false",
+        "grad_2027": "true",
+        "python_sql": "true",
+        "automation_qa": "true",
+        "english_cet6": "unknown",
+        "stats_abtest": "unknown"
+      },
+      "deprioritize_tags": [
+        "加班多",
+        "出差多"
+      ],
+      "applications": [
+        {
+          "jd_id": "dev_01",
+          "batch_id": "batch_alpha_2027",
+          "job_kind": "campus",
+          "status": "submitted"
+        },
+        {
+          "jd_id": "ho_01",
+          "batch_id": "batch_alpha_2027",
+          "job_kind": "campus",
+          "status": "withdrawn"
+        },
+        {
+          "jd_id": "dev_03",
+          "batch_id": "batch_beta_2027",
+          "job_kind": "campus",
+          "status": "saved"
+        },
+        {
+          "jd_id": "ho_06",
+          "batch_id": "batch_gamma_2027",
+          "job_kind": "intern",
+          "status": "submitted"
+        }
+      ]
+    }
+  ]
+}

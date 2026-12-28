@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        env:
+          PYTHONPATH: src
+        run: python -B -m unittest discover -s tests -p "test_*.py" -v
+      - name: Verify contract CLI pipeline
+        env:
+          PYTHONPATH: src
+        run: |
+          python -B -m apply_check.cli validate --data-dir data
+          python -B -m apply_check.cli evaluate --data-dir data
+          python -B -m apply_check.cli funnel --data-dir data
+          python -B -m apply_check.cli build --data-dir data --out /tmp/apply_check_index.html
+          cmp -s site/index.html /tmp/apply_check_index.html

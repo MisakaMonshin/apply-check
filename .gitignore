@@ -1,0 +1,12 @@
+# .gitignore for apply-check
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db

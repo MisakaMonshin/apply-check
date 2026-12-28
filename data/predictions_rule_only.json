@@ -1,0 +1,703 @@
+{
+  "policy_id": "rule_only",
+  "data_origin": "synthetic_fixture",
+  "items": [
+    {
+      "jd_id": "dev_01",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d1_1",
+          "req_type": "hard_requirement",
+          "fact_key": "grad_2027",
+          "expected_value": "true",
+          "quote_text": "须为2027届应届毕业生",
+          "quote_start": 15,
+          "quote_end": 27
+        },
+        {
+          "req_id": "d1_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "有相关实习经历者优先",
+          "quote_start": 28,
+          "quote_end": 38
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 39,
+          "quote_end": 74
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_02",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d2_1",
+          "req_type": "hard_requirement",
+          "fact_key": "python_sql",
+          "expected_value": "true",
+          "quote_text": "熟练掌握SQL与Python数据处理",
+          "quote_start": 13,
+          "quote_end": 31
+        },
+        {
+          "req_id": "d2_2",
+          "req_type": "preference_bonus",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "熟悉AB实验设计者加分",
+          "quote_start": 32,
+          "quote_end": 43
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 44,
+          "quote_end": 79
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_03",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d3_1",
+          "req_type": "hard_requirement",
+          "fact_key": "automation_qa",
+          "expected_value": "true",
+          "quote_text": "具备接口自动化测试项目经验",
+          "quote_start": 15,
+          "quote_end": 28
+        },
+        {
+          "req_id": "d3_2",
+          "req_type": "hard_requirement",
+          "fact_key": "grad_2027",
+          "expected_value": "true",
+          "quote_text": "2027届毕业且可按期入职",
+          "quote_start": 29,
+          "quote_end": 42
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 43,
+          "quote_end": 68
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_04",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d4_1",
+          "req_type": "hard_requirement",
+          "fact_key": "automation_qa",
+          "expected_value": "true",
+          "quote_text": "能够独立编写基础自动化用例",
+          "quote_start": 13,
+          "quote_end": 26
+        },
+        {
+          "req_id": "d4_2",
+          "req_type": "preference_bonus",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "英语六级及以上优先考虑",
+          "quote_start": 27,
+          "quote_end": 38
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 39,
+          "quote_end": 64
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_05",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d5_1",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "有SaaS或AI产品实习经验更佳",
+          "quote_start": 14,
+          "quote_end": 30
+        },
+        {
+          "req_id": "d5_2",
+          "req_type": "hard_requirement",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "要求通过大学英语六级",
+          "quote_start": 31,
+          "quote_end": 41
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 42,
+          "quote_end": 68
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 1,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_06",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d6_1",
+          "req_type": "hard_requirement",
+          "fact_key": "python_sql",
+          "expected_value": "true",
+          "quote_text": "需能用SQL完成日常取数分析",
+          "quote_start": 11,
+          "quote_end": 25
+        },
+        {
+          "req_id": "d6_2",
+          "req_type": "preference_bonus",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "了解统计学假设检验者优先",
+          "quote_start": 26,
+          "quote_end": 38
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 39,
+          "quote_end": 65
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 1,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_07",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d7_2",
+          "req_type": "hard_requirement",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "须掌握基础实验设计与指标拆解",
+          "quote_start": 23,
+          "quote_end": 37
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 38,
+          "quote_end": 73
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "dev_08",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "d8_1",
+          "req_type": "hard_requirement",
+          "fact_key": "automation_qa",
+          "expected_value": "true",
+          "quote_text": "需具备持续集成与测试脚本开发能力",
+          "quote_start": 9,
+          "quote_end": 25
+        },
+        {
+          "req_id": "d8_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "有互联网测试实习经历优先",
+          "quote_start": 26,
+          "quote_end": 38
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 39,
+          "quote_end": 64
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_01",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h1_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "过往拥有模型评测实习背景者优先",
+          "quote_start": 28,
+          "quote_end": 43
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 44,
+          "quote_end": 79
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_02",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h2_2",
+          "req_type": "preference_bonus",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "具备英文技术文档阅读能力优先",
+          "quote_start": 32,
+          "quote_end": 46
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 47,
+          "quote_end": 82
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_03",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h3_2",
+          "req_type": "preference_bonus",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "做过漏斗或留存分析实验者优先",
+          "quote_start": 31,
+          "quote_end": 45
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 46,
+          "quote_end": 71
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_04",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h4_1",
+          "req_type": "hard_requirement",
+          "fact_key": "python_sql",
+          "expected_value": "true",
+          "quote_text": "入职前须能熟练使用SQL分析数据",
+          "quote_start": 9,
+          "quote_end": 25
+        },
+        {
+          "req_id": "h4_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "有数据分析实习者优先",
+          "quote_start": 26,
+          "quote_end": 36
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 37,
+          "quote_end": 62
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_05",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h5_1",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "有产品实习经验的同学优先考虑",
+          "quote_start": 10,
+          "quote_end": 24
+        },
+        {
+          "req_id": "h5_2",
+          "req_type": "hard_requirement",
+          "fact_key": "grad_2027",
+          "expected_value": "true",
+          "quote_text": "招聘对象仅限2027届毕业生",
+          "quote_start": 25,
+          "quote_end": 39
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 40,
+          "quote_end": 66
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 2,
+        "max_remaining": 2
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_06",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h6_2",
+          "req_type": "preference_bonus",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "通过六级考试者更具优势",
+          "quote_start": 27,
+          "quote_end": 38
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 39,
+          "quote_end": 65
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 1,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_07",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h7_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "曾参与压测或质量平台实习者优先",
+          "quote_start": 32,
+          "quote_end": 47
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 48,
+          "quote_end": 83
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_08",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h8_2",
+          "req_type": "preference_bonus",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "英语读写熟练者优先",
+          "quote_start": 27,
+          "quote_end": 36
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_alpha_2027",
+          "quote_text": "同一批次最多提交2个正式岗位，实习批次单独计数，撤回说明未明确是否恢复",
+          "quote_start": 37,
+          "quote_end": 72
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 0,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_09",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h9_1",
+          "req_type": "hard_requirement",
+          "fact_key": "grad_2027",
+          "expected_value": "true",
+          "quote_text": "须满足2027届校园招聘毕业年份",
+          "quote_start": 10,
+          "quote_end": 26
+        },
+        {
+          "req_id": "h9_2",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "具备硬件或语音产品实习背景优先",
+          "quote_start": 27,
+          "quote_end": 42
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 43,
+          "quote_end": 68
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_10",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h10_1",
+          "req_type": "hard_requirement",
+          "fact_key": "automation_qa",
+          "expected_value": "true",
+          "quote_text": "候选人必须有自动化测试脚本能力",
+          "quote_start": 11,
+          "quote_end": 26
+        },
+        {
+          "req_id": "h10_2",
+          "req_type": "preference_bonus",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "了解测试数据统计分析者优先",
+          "quote_start": 27,
+          "quote_end": 40
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_beta_2027",
+          "quote_text": "本批合并校招与实习共限3个志愿，撤回后名额即时释放",
+          "quote_start": 41,
+          "quote_end": 66
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 3,
+        "max_remaining": 3
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_11",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h11_1",
+          "req_type": "preference_bonus",
+          "fact_key": "related_internship",
+          "expected_value": "true",
+          "quote_text": "拥有相关实习经历的申请者优先",
+          "quote_start": 11,
+          "quote_end": 25
+        },
+        {
+          "req_id": "h11_2",
+          "req_type": "hard_requirement",
+          "fact_key": "english_cet6",
+          "expected_value": "true",
+          "quote_text": "须持有大学英语六级合格成绩",
+          "quote_start": 26,
+          "quote_end": 39
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 40,
+          "quote_end": 66
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 1,
+        "max_remaining": 1
+      },
+      "review_seconds_proxy": 75
+    },
+    {
+      "jd_id": "ho_12",
+      "candidate_id": "cand_01",
+      "extracted_requirements": [
+        {
+          "req_id": "h12_1",
+          "req_type": "hard_requirement",
+          "fact_key": "python_sql",
+          "expected_value": "true",
+          "quote_text": "硬性要求熟练使用SQL进行数据核验",
+          "quote_start": 11,
+          "quote_end": 28
+        },
+        {
+          "req_id": "h12_2",
+          "req_type": "hard_requirement",
+          "fact_key": "stats_abtest",
+          "expected_value": "true",
+          "quote_text": "务必掌握因果推断或AB实验基础知识",
+          "quote_start": 29,
+          "quote_end": 46
+        },
+        {
+          "req_id": "r_quota",
+          "req_type": "batch_quota_rule",
+          "fact_key": "batch_quota",
+          "expected_value": "batch_gamma_2027",
+          "quote_text": "每人限报2个志愿，实习单独核算，已撤回志愿不退还名额",
+          "quote_start": 47,
+          "quote_end": 73
+        }
+      ],
+      "predicted_remaining_slots": {
+        "min_remaining": 2,
+        "max_remaining": 2
+      },
+      "review_seconds_proxy": 75
+    }
+  ]
+}

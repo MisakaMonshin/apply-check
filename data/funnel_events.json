@@ -1,0 +1,1345 @@
+{
+  "as_of_ts": "2026-12-28T00:00:00Z",
+  "events": [
+    {
+      "event_id": "evt_0001",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-07T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0002",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0003",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:15:00Z"
+    },
+    {
+      "event_id": "evt_0004",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-07T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0005",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-07T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0006",
+      "user_id": "u_01",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "advance",
+      "event_ts": "2026-12-10T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0007",
+      "user_id": "u_02",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-08T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0008",
+      "user_id": "u_02",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-08T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0009",
+      "user_id": "u_02",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-08T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0010",
+      "user_id": "u_02",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "advance",
+      "event_ts": "2026-12-12T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0011",
+      "user_id": "u_03",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-09T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0012",
+      "user_id": "u_03",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-09T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0013",
+      "user_id": "u_03",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-09T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0014",
+      "user_id": "u_03",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-09T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0015",
+      "user_id": "u_03",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "advance",
+      "event_ts": "2026-12-14T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0016",
+      "user_id": "u_04",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-10T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0017",
+      "user_id": "u_04",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-10T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0018",
+      "user_id": "u_04",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-10T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0019",
+      "user_id": "u_04",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "advance",
+      "event_ts": "2026-12-13T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0020",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-11T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0021",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-11T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0022",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-11T22:15:00Z"
+    },
+    {
+      "event_id": "evt_0023",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-11T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0024",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-11T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0025",
+      "user_id": "u_05",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "advance",
+      "event_ts": "2026-12-15T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0026",
+      "user_id": "u_06",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-12T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0027",
+      "user_id": "u_06",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-12T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0028",
+      "user_id": "u_06",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-12T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0029",
+      "user_id": "u_06",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "advance",
+      "event_ts": "2026-12-17T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0030",
+      "user_id": "u_07",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-13T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0031",
+      "user_id": "u_07",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-13T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0032",
+      "user_id": "u_07",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-13T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0033",
+      "user_id": "u_07",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-13T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0034",
+      "user_id": "u_07",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "advance",
+      "event_ts": "2026-12-16T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0035",
+      "user_id": "u_08",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-14T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0036",
+      "user_id": "u_08",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-14T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0037",
+      "user_id": "u_08",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-14T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0038",
+      "user_id": "u_08",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "advance",
+      "event_ts": "2026-12-18T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0039",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-07T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0040",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0041",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:15:00Z"
+    },
+    {
+      "event_id": "evt_0042",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-07T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0043",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-07T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0044",
+      "user_id": "u_09",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "advance",
+      "event_ts": "2026-12-12T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0045",
+      "user_id": "u_10",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-08T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0046",
+      "user_id": "u_10",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-08T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0047",
+      "user_id": "u_10",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-08T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0048",
+      "user_id": "u_10",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "advance",
+      "event_ts": "2026-12-17T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0049",
+      "user_id": "u_11",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-09T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0050",
+      "user_id": "u_11",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-09T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0051",
+      "user_id": "u_11",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-09T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0052",
+      "user_id": "u_11",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-09T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0053",
+      "user_id": "u_12",
+      "job_id": "ho_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-10T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0054",
+      "user_id": "u_12",
+      "job_id": "ho_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-10T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0055",
+      "user_id": "u_12",
+      "job_id": "ho_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-10T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0056",
+      "user_id": "u_13",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-11T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0057",
+      "user_id": "u_13",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-11T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0058",
+      "user_id": "u_13",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-11T22:15:00Z"
+    },
+    {
+      "event_id": "evt_0059",
+      "user_id": "u_13",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-11T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0060",
+      "user_id": "u_13",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-11T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0061",
+      "user_id": "u_14",
+      "job_id": "ho_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-12T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0062",
+      "user_id": "u_14",
+      "job_id": "ho_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-12T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0063",
+      "user_id": "u_14",
+      "job_id": "ho_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-12T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0064",
+      "user_id": "u_15",
+      "job_id": "ho_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-13T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0065",
+      "user_id": "u_15",
+      "job_id": "ho_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-13T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0066",
+      "user_id": "u_15",
+      "job_id": "ho_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-13T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0067",
+      "user_id": "u_15",
+      "job_id": "ho_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-13T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0068",
+      "user_id": "u_16",
+      "job_id": "ho_08",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-14T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0069",
+      "user_id": "u_16",
+      "job_id": "ho_08",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-14T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0070",
+      "user_id": "u_16",
+      "job_id": "ho_08",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-14T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0071",
+      "user_id": "u_17",
+      "job_id": "ho_09",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-07T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0072",
+      "user_id": "u_17",
+      "job_id": "ho_09",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0073",
+      "user_id": "u_17",
+      "job_id": "ho_09",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-07T22:15:00Z"
+    },
+    {
+      "event_id": "evt_0074",
+      "user_id": "u_17",
+      "job_id": "ho_09",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-07T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0075",
+      "user_id": "u_17",
+      "job_id": "ho_09",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-07T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0076",
+      "user_id": "u_18",
+      "job_id": "ho_10",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-08T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0077",
+      "user_id": "u_18",
+      "job_id": "ho_10",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-08T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0078",
+      "user_id": "u_18",
+      "job_id": "ho_10",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-08T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0079",
+      "user_id": "u_19",
+      "job_id": "ho_11",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-09T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0080",
+      "user_id": "u_19",
+      "job_id": "ho_11",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-09T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0081",
+      "user_id": "u_19",
+      "job_id": "ho_11",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-09T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0082",
+      "user_id": "u_19",
+      "job_id": "ho_11",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-09T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0083",
+      "user_id": "u_20",
+      "job_id": "ho_12",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-10T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0084",
+      "user_id": "u_20",
+      "job_id": "ho_12",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-10T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0085",
+      "user_id": "u_20",
+      "job_id": "ho_12",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-10T22:30:00Z"
+    },
+    {
+      "event_id": "evt_0086",
+      "user_id": "u_21",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-24T23:00:00Z"
+    },
+    {
+      "event_id": "evt_0087",
+      "user_id": "u_21",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-24T23:05:00Z"
+    },
+    {
+      "event_id": "evt_0088",
+      "user_id": "u_21",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T23:20:00Z"
+    },
+    {
+      "event_id": "evt_0089",
+      "user_id": "u_21",
+      "job_id": "dev_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "advance",
+      "event_ts": "2026-12-25T23:20:00Z"
+    },
+    {
+      "event_id": "evt_0090",
+      "user_id": "u_22",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-24T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0091",
+      "user_id": "u_22",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-24T22:05:00Z"
+    },
+    {
+      "event_id": "evt_0092",
+      "user_id": "u_22",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-24T22:10:00Z"
+    },
+    {
+      "event_id": "evt_0093",
+      "user_id": "u_22",
+      "job_id": "dev_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T22:20:00Z"
+    },
+    {
+      "event_id": "evt_0094",
+      "user_id": "u_23",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-24T21:00:00Z"
+    },
+    {
+      "event_id": "evt_0095",
+      "user_id": "u_23",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-24T21:05:00Z"
+    },
+    {
+      "event_id": "evt_0096",
+      "user_id": "u_23",
+      "job_id": "dev_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T21:20:00Z"
+    },
+    {
+      "event_id": "evt_0097",
+      "user_id": "u_24",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-24T20:00:00Z"
+    },
+    {
+      "event_id": "evt_0098",
+      "user_id": "u_24",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-24T20:05:00Z"
+    },
+    {
+      "event_id": "evt_0099",
+      "user_id": "u_24",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-24T20:10:00Z"
+    },
+    {
+      "event_id": "evt_0100",
+      "user_id": "u_24",
+      "job_id": "dev_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T20:20:00Z"
+    },
+    {
+      "event_id": "evt_0101",
+      "user_id": "u_25",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-24T19:00:00Z"
+    },
+    {
+      "event_id": "evt_0102",
+      "user_id": "u_25",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-24T19:05:00Z"
+    },
+    {
+      "event_id": "evt_0103",
+      "user_id": "u_25",
+      "job_id": "dev_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T19:20:00Z"
+    },
+    {
+      "event_id": "evt_0104",
+      "user_id": "u_26",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-24T18:00:00Z"
+    },
+    {
+      "event_id": "evt_0105",
+      "user_id": "u_26",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-24T18:05:00Z"
+    },
+    {
+      "event_id": "evt_0106",
+      "user_id": "u_26",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-24T18:10:00Z"
+    },
+    {
+      "event_id": "evt_0107",
+      "user_id": "u_26",
+      "job_id": "dev_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "submit",
+      "event_ts": "2026-12-24T18:20:00Z"
+    },
+    {
+      "event_id": "evt_0108",
+      "user_id": "u_27",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-14T22:00:00Z"
+    },
+    {
+      "event_id": "evt_0109",
+      "user_id": "u_27",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-14T22:08:00Z"
+    },
+    {
+      "event_id": "evt_0110",
+      "user_id": "u_27",
+      "job_id": "dev_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-14T22:12:00Z"
+    },
+    {
+      "event_id": "evt_0111",
+      "user_id": "u_28",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-14T21:00:00Z"
+    },
+    {
+      "event_id": "evt_0112",
+      "user_id": "u_28",
+      "job_id": "dev_08",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-14T21:08:00Z"
+    },
+    {
+      "event_id": "evt_0113",
+      "user_id": "u_29",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-14T20:00:00Z"
+    },
+    {
+      "event_id": "evt_0114",
+      "user_id": "u_29",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-14T20:08:00Z"
+    },
+    {
+      "event_id": "evt_0115",
+      "user_id": "u_29",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-14T20:12:00Z"
+    },
+    {
+      "event_id": "evt_0116",
+      "user_id": "u_30",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-14T19:00:00Z"
+    },
+    {
+      "event_id": "evt_0117",
+      "user_id": "u_30",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-14T19:08:00Z"
+    },
+    {
+      "event_id": "evt_0118",
+      "user_id": "u_31",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-14T18:00:00Z"
+    },
+    {
+      "event_id": "evt_0119",
+      "user_id": "u_31",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-14T18:08:00Z"
+    },
+    {
+      "event_id": "evt_0120",
+      "user_id": "u_31",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "save",
+      "event_ts": "2026-12-14T18:12:00Z"
+    },
+    {
+      "event_id": "evt_0121",
+      "user_id": "u_32",
+      "job_id": "ho_04",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "referral",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-16T17:00:00Z"
+    },
+    {
+      "event_id": "evt_0122",
+      "user_id": "u_33",
+      "job_id": "ho_05",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "campus_portal",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-16T16:00:00Z"
+    },
+    {
+      "event_id": "evt_0123",
+      "user_id": "u_34",
+      "job_id": "ho_06",
+      "batch_id": "batch_gamma_2027",
+      "source_channel": "search",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-16T15:00:00Z"
+    },
+    {
+      "event_id": "evt_0124",
+      "user_id": "u_35",
+      "job_id": "ho_07",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-16T14:00:00Z"
+    },
+    {
+      "event_id": "evt_0125",
+      "user_id": "u_36",
+      "job_id": "ho_08",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-16T13:00:00Z"
+    },
+    {
+      "event_id": "evt_0126",
+      "user_id": "u_err1",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "view",
+      "event_ts": "2026-12-14T00:20:00Z"
+    },
+    {
+      "event_id": "evt_0127",
+      "user_id": "u_err1",
+      "job_id": "ho_01",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "search",
+      "role_track": "ai_pm",
+      "event_type": "check",
+      "event_ts": "2026-12-14T00:10:00Z"
+    },
+    {
+      "event_id": "evt_0128",
+      "user_id": "u_err2",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "test_dev",
+      "event_type": "view",
+      "event_ts": "2026-12-14T00:00:00Z"
+    },
+    {
+      "event_id": "evt_0129",
+      "user_id": "u_err2",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "test_dev",
+      "event_type": "check",
+      "event_ts": "2026-12-14T00:10:00Z"
+    },
+    {
+      "event_id": "evt_0130",
+      "user_id": "u_err2",
+      "job_id": "ho_02",
+      "batch_id": "batch_alpha_2027",
+      "source_channel": "referral",
+      "role_track": "test_dev",
+      "event_type": "save",
+      "event_ts": "2026-12-14T00:05:00Z"
+    },
+    {
+      "event_id": "evt_0131",
+      "user_id": "u_err3",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "view",
+      "event_ts": "2026-12-14T00:00:00Z"
+    },
+    {
+      "event_id": "evt_0132",
+      "user_id": "u_err3",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "check",
+      "event_ts": "2026-12-14T00:10:00Z"
+    },
+    {
+      "event_id": "evt_0133",
+      "user_id": "u_err3",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "submit",
+      "event_ts": "2026-12-14T00:15:00Z"
+    },
+    {
+      "event_id": "evt_0134",
+      "user_id": "u_err3",
+      "job_id": "ho_03",
+      "batch_id": "batch_beta_2027",
+      "source_channel": "campus_portal",
+      "role_track": "data_analysis",
+      "event_type": "save",
+      "event_ts": "2026-12-14T00:25:00Z"
+    }
+  ]
+}
