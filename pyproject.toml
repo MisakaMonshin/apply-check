@@ -17,3 +17,6 @@ apply-check = "apply_check.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+apply_check = ["tokens.css"]

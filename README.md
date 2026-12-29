@@ -1,11 +1,15 @@
 # `apply-check` · 校招志愿核对助手
 
+[在线交互演示](https://misakamonshin.github.io/apply-check/)
+
+![apply-check 首屏预览](docs/preview.png)
+
 > **数据声明**：本仓库中的全部岗位描述、候选人事实、三路预测快照与投递漏斗事件均为**合成数据（`synthetic_fixture`）**，仅用于 AI 产品经理、测试开发与数据分析校招面试演示，不代表真实招聘结论、真实用户访谈结果或真实模型表现。
 
 **同时申请多家公司且志愿名额受限时，应届生容易把「优先」看成「必须」、漏看撤回是否恢复名额，或把个人偏好和企业硬条件混在一起误删可投岗位。**  
 本人设计并实现了零外部运行时依赖的 `apply-check`：通过原文引用精确高亮、确定性资格与偏好隔离规则、保守批次名额区间、三路离线评测与 SQLite 漏斗专题，把每条投递判断都落到可核查的证据上。
 
-- **离线交互原型**：直接双击打开 `site/index.html`（零网络请求、零外部字体/CDN）。
+- **离线交互原型**：保留同目录的 `tokens.css`，直接双击打开 `site/index.html`（零网络请求、零外部字体/CDN）。
 - **验证入口**：`python -B -m unittest discover -s tests -p "test_*.py" -v` 与 `python -B -m apply_check.cli all --data-dir data --out site/index.html`。
 
 ## 30 秒演示脚本

@@ -1,4 +1,4 @@
-"""Self-contained offline HTML prototype, 3-way evaluation, and SQL funnel renderer."""
+"""Offline HTML prototype, 3-way evaluation, and SQL funnel renderer."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ def _safe_json_for_script(obj: Any) -> str:
 
 
 def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict[str, Any]) -> str:
-    """Render offline self-contained single-page HTML for apply-check."""
+    """Render offline single-page HTML for apply-check."""
     payload = {
         "jds": bundle["jds"],
         "candidates": bundle["candidates"]["candidates"],
@@ -32,6 +32,8 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     banner_text = html.escape(
         "全部为合成数据与模拟预测，仅用于产品、测试及数据分析演示，不代表真实招聘结论或模型表现。"
     )
+    title = "apply-check · 校招志愿核对助手"
+    description = "用合成岗位数据对比「优先」与「必须」，高亮原文证据，模拟撤回后的可用名额，查看三路离线评测和 SQL 投递漏斗。"
     sql_escaped = html.escape(FUNNEL_SQL_QUERY)
 
     return f"""<!DOCTYPE html>
@@ -39,44 +41,22 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>apply-check · 校招志愿核对助手</title>
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://misakamonshin.github.io/apply-check/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%233730a3'/%3E%3Cpath%20d='M8%2016l5%205L24%2010'%20stroke='white'%20stroke-width='4'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./tokens.css">
 <style>
-  :root {{
-    --bg: #f8fafc;
-    --card: #ffffff;
-    --border: #e2e8f0;
-    --text: #0f172a;
-    --muted: #475569;
-    --accent: #3730a3;
-    --accent-bg: #eef2ff;
-    --ok: #047857;
-    --ok-bg: #ecfdf5;
-    --ok-bd: #a7f3d0;
-    --bad: #be123c;
-    --bad-bg: #fff1f2;
-    --bad-bd: #fecdd3;
-    --warn: #b45309;
-    --warn-bg: #fffbeb;
-    --warn-bd: #fde68a;
-    --verify: #6d28d9;
-    --verify-bg: #f5f3ff;
-    --verify-bd: #ddd6fe;
-  }}
-  * {{ box-sizing: border-box; }}
-  body {{
-    margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.55;
-  }}
-  .wrap {{ max-width: 1200px; margin: 0 auto; padding: 16px 20px 48px; }}
+  .wrap {{ max-width: 1200px; margin: 0 auto; padding: var(--space-4) var(--space-5) 48px; overflow-wrap: anywhere; }}
   #synthetic-banner {{
     background: var(--warn-bg);
     border: 1px solid var(--warn-bd);
     color: #92400e;
     padding: 10px 14px;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     font-weight: 600;
     font-size: 13px;
     margin-bottom: 14px;
@@ -92,16 +72,13 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
   header h1 {{ margin: 0; font-size: 22px; }}
   header p {{ margin: 2px 0 0; font-size: 13px; color: var(--muted); }}
   .btn {{
-    border: 1px solid var(--border);
-    background: var(--card);
     color: var(--text);
-    border-radius: 6px;
     padding: 6px 12px;
     font-size: 13px;
     cursor: pointer;
     font-weight: 500;
   }}
-  .btn:hover {{ background: #f1f5f9; }}
+  .btn:hover {{ background: var(--surface-subtle); }}
   .btn.active {{ background: var(--accent); color: #fff; border-color: var(--accent); }}
   .btn-sm {{ padding: 3px 8px; font-size: 12px; }}
   .tabs {{
@@ -117,37 +94,19 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
   .grid-2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }}
   .grid-3 {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }}
   @media (max-width: 860px) {{
-    .grid-2, .grid-3 {{ grid-template-columns: 1fr; }}
+    .grid-2, .grid-3 {{ grid-template-columns: minmax(0, 1fr); }}
   }}
   .card {{
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
     padding: 14px 16px;
     margin-bottom: 14px;
   }}
   .card h2, .card h3 {{ margin: 0 0 8px; font-size: 16px; }}
   .muted {{ color: var(--muted); font-size: 12.5px; }}
-  .badge {{
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    border-radius: 999px;
-    padding: 2px 10px;
-    font-size: 12px;
-    font-weight: 700;
-    border: 1px solid transparent;
-    white-space: nowrap;
-  }}
-  .badge-eligible {{ background: var(--ok-bg); color: var(--ok); border-color: var(--ok-bd); }}
-  .badge-ineligible {{ background: var(--bad-bg); color: var(--bad); border-color: var(--bad-bd); }}
-  .badge-pending_info {{ background: var(--warn-bg); color: var(--warn); border-color: var(--warn-bd); }}
-  .badge-needs_verification {{ background: var(--verify-bg); color: var(--verify); border-color: var(--verify-bd); }}
-  .badge-tag {{ background: #f1f5f9; color: #334155; border-color: #cbd5e1; font-weight: 500; }}
+  .badge-tag {{ background: var(--surface-subtle); color: #334155; border-color: #cbd5e1; font-weight: 500; }}
   .badge-pref {{ background: #fef3c7; color: #92400e; border-color: #fcd34d; }}
   .badge-type-hard {{ background: #fee2e2; color: #991b1b; border-color: #fca5a5; }}
   .badge-type-bonus {{ background: #e0f2fe; color: #075985; border-color: #7dd3fc; }}
-  .badge-type-quota {{ background: #f1f5f9; color: #475569; border-color: #cbd5e1; }}
+  .badge-type-quota {{ background: var(--surface-subtle); color: var(--muted); border-color: #cbd5e1; }}
   .ctrl-row {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0; }}
   .ctrl-label {{ min-width: 150px; font-size: 13px; font-weight: 600; }}
   .req-row {{
@@ -158,7 +117,7 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     gap: 8px;
     padding: 6px 8px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
     margin-top: 6px;
     background: #fcfdff;
   }}
@@ -173,16 +132,16 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     text-decoration: underline;
   }}
   #quote-viewer {{
-    background: #f8fafc;
+    background: var(--bg);
     border: 1px dashed #94a3b8;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     padding: 12px;
     font-size: 14px;
     min-height: 68px;
   }}
   #quote-viewer mark {{
     background: #fef08a;
-    color: #0f172a;
+    color: var(--text);
     padding: 1px 3px;
     border-radius: 3px;
     font-weight: 600;
@@ -203,26 +162,25 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     border: 1px solid var(--warn-bd);
     color: #92400e;
     padding: 8px 10px;
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
     font-size: 13px;
     font-weight: 600;
     margin-top: 8px;
   }}
-  table {{ width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }}
-  th, td {{ border: 1px solid var(--border); padding: 7px 9px; text-align: left; vertical-align: top; }}
-  th {{ background: #f1f5f9; font-weight: 600; }}
-  .kpi {{ background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }}
+  .table-scroll {{ overflow-x: auto; overflow-wrap: normal; }}
+  .table-scroll th {{ white-space: nowrap; }}
+  .kpi {{ background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 12px; }}
   .kpi .val {{ font-size: 20px; font-weight: 700; margin-top: 2px; }}
   .funnel-row {{ display: flex; align-items: center; gap: 10px; margin: 7px 0; }}
   .funnel-label {{ width: 140px; font-size: 13px; font-weight: 600; }}
-  .funnel-track {{ flex: 1; background: #e2e8f0; border-radius: 6px; height: 22px; overflow: hidden; }}
+  .funnel-track {{ flex: 1; background: var(--border); border-radius: var(--radius-sm); height: 22px; overflow: hidden; }}
   .funnel-bar {{ height: 100%; background: var(--accent); display: flex; align-items: center; padding-left: 8px; color: #fff; font-size: 12px; font-weight: 600; min-width: 36px; }}
   .funnel-bar.optional {{ background: #0284c7; }}
   pre.sql-box {{
-    background: #0f172a;
-    color: #e2e8f0;
+    background: var(--text);
+    color: var(--border);
     padding: 12px;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     overflow-x: auto;
     font-size: 12px;
     line-height: 1.5;
@@ -231,16 +189,28 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
   .log-item {{ border-bottom: 1px solid var(--border); padding: 4px 0; }}
   .gate-ok {{ color: var(--ok); font-weight: 700; }}
   .gate-bad {{ color: var(--bad); font-weight: 700; }}
-  details {{ border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; margin-top: 8px; background: #fff; }}
+  details {{ padding: 6px 10px; margin-top: var(--space-2); }}
   summary {{ cursor: pointer; font-weight: 600; font-size: 13px; }}
+  @media (max-width: 480px) {{
+    .wrap {{ padding-inline: var(--space-3); }}
+    .card {{ padding: var(--space-3); }}
+    .badge-pref {{ max-width: 100%; white-space: normal; }}
+    .req-row > div, .quote-btn, select {{ max-width: 100%; }}
+    .quote-btn {{ overflow-wrap: anywhere; }}
+    .tabs .btn:first-child {{ flex-basis: 100%; }}
+    .tabs .btn {{ flex: 1 1 auto; }}
+    #fact-controls .ctrl-label {{ flex-basis: 100%; }}
+    #fact-controls .ctrl-row {{ margin-bottom: var(--space-3); }}
+  }}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">跳至主内容</a>
 <div class="wrap">
   <div id="synthetic-banner">{banner_text}</div>
   <header>
     <div>
-      <h1>apply-check · 校招志愿核对助手</h1>
+      <h1>{title}</h1>
       <p>原文证据高亮 · 个人偏好与企业资格隔离 · 保守名额区间 · 三路离线评测 · SQLite 投递漏斗</p>
     </div>
     <button id="reset-demo" class="btn" type="button">重置演示状态</button>
@@ -252,6 +222,7 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     <button class="btn" role="tab" aria-selected="false" aria-controls="tab-funnel" data-tab="tab-funnel" type="button">SQL 投递漏斗专题</button>
   </nav>
 
+  <main id="main-content" tabindex="-1">
   <section id="tab-workbench" class="tab-panel active" role="tabpanel">
     <div class="card">
       <h2>30 秒对比：「优先」vs「必须」（Hero Demo）</h2>
@@ -321,6 +292,7 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
       <pre class="sql-box" id="sql-text">{sql_escaped}</pre>
     </div>
   </section>
+  </main>
 </div>
 
 <script id="app-data" type="application/json">{embedded_json}</script>
@@ -495,7 +467,7 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
         "<strong>" + esc(jd.title) + "</strong>" +
         "<span class='badge " + em.cls + "'>" + em.text + "</span>" +
         "</div>" +
-        "<div style='font-size:14px;background:#f8fafc;padding:8px 10px;border-radius:6px;margin-bottom:6px;'>" +
+        "<div style='font-size:14px;background:var(--bg);padding:8px 10px;border-radius:var(--radius-sm);margin-bottom:6px;'>" +
         "原文关键句：<strong>「" + esc(target.req.quote_text) + "」</strong>" +
         "</div>" +
         "<div class='muted'>条款分类：<span class='badge " + tm.cls + "'>" + tm.text + "</span> · 条目判定：" + esc(VERDICT_TEXT[target.verdict]) + "</div>" +
@@ -668,7 +640,7 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
     const spData = DATA.evaluation[split];
     const pids = ["rule_only", "llm_only", "llm_plus_rule"];
     const box = document.getElementById("evaluation-table");
-    let html = "<table><thead><tr><th>指标</th><th>发布门槛</th><th>rule_only</th><th>llm_only</th><th>llm_plus_rule</th></tr></thead><tbody>";
+    let html = "<div class='table-scroll'><table><thead><tr><th>指标</th><th>发布门槛</th><th>rule_only</th><th>llm_only</th><th>llm_plus_rule</th></tr></thead><tbody>";
     const rows = [
       ["样本数", "—", p => p.sample_count],
       ["误剔除率 false_exclusion_rate", "== 0", p => fmtRate(p.metrics.false_exclusion_rate)],
@@ -684,15 +656,15 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
         pids.map(pid => "<td>" + (label.includes("gate_passed") ? fn(spData[pid]) : esc(fn(spData[pid]))) + "</td>").join("") +
         "</tr>";
     }});
-    html += "</tbody></table>";
+    html += "</tbody></table></div>";
     pids.forEach(pid => {{
       const fails = spData[pid].failures;
       html += "<details><summary>" + esc(pid) + " 失败明细（" + fails.length + " 条）</summary>";
       if (!fails.length) html += "<div class='muted' style='margin-top:6px;'>无失败记录。</div>";
       else {{
-        html += "<table><thead><tr><th>jd_id</th><th>candidate_id</th><th>指标</th><th>原因</th></tr></thead><tbody>" +
+        html += "<div class='table-scroll'><table><thead><tr><th>jd_id</th><th>candidate_id</th><th>指标</th><th>原因</th></tr></thead><tbody>" +
           fails.map(f => "<tr><td>" + esc(f.jd_id) + "</td><td>" + esc(f.candidate_id) + "</td><td>" + esc(f.metric) + "</td><td>" + esc(f.reason) + "</td></tr>").join("") +
-          "</tbody></table>";
+          "</tbody></table></div>";
       }}
       html += "</details>";
     }});
@@ -707,14 +679,14 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
       "<div class='funnel-row'><div class='funnel-label'>" + esc(label) + "</div>" +
       "<div class='funnel-track'><div class='funnel-bar" + (opt?" optional":"") + "' style='width:" + Math.max(5, Math.round(count / base * 100)) + "%'>" + count + "</div></div></div>";
     const groupTable = (title, obj) =>
-      "<h3 style='margin-top:16px;'>" + esc(title) + "</h3><table><thead><tr><th>维度</th><th>浏览</th><th>核对</th><th>收藏（可选）</th><th>提交</th><th>核对→提交率</th><th>浏览→核对流失</th><th>成熟提交</th><th>7日推进率</th><th>乱序异常</th></tr></thead><tbody>" +
+      "<h3 style='margin-top:16px;'>" + esc(title) + "</h3><div class='table-scroll'><table><thead><tr><th>维度</th><th>浏览</th><th>核对</th><th>收藏（可选）</th><th>提交</th><th>核对→提交率</th><th>浏览→核对流失</th><th>成熟提交</th><th>7日推进率</th><th>乱序异常</th></tr></thead><tbody>" +
       Object.entries(obj).map(([k, s]) =>
         "<tr><td><strong>" + esc(k) + "</strong></td><td>" + s.view_count + "</td><td>" + s.check_count + "</td><td>" + s.save_count + "</td><td>" + s.submit_count + "</td><td>" + esc(fmtRate(s.check_to_submit_rate)) + "</td><td>" + s.view_to_check_drop_count + "</td><td>" + s.mature_submit_count + "</td><td>" + esc(fmtRate(s["7d_advance_rate"])) + "</td><td>" + s.order_anomaly_count + "</td></tr>"
-      ).join("") + "</tbody></table>";
+      ).join("") + "</tbody></table></div>";
     const anomHtml = f.anomalies.length
-      ? "<table><thead><tr><th>user_id</th><th>job_id</th><th>batch_id</th><th>乱序原因</th></tr></thead><tbody>" +
+      ? "<div class='table-scroll'><table><thead><tr><th>user_id</th><th>job_id</th><th>batch_id</th><th>乱序原因</th></tr></thead><tbody>" +
         f.anomalies.map(a => "<tr><td>" + esc(a.user_id) + "</td><td>" + esc(a.job_id) + "</td><td>" + esc(a.batch_id) + "</td><td>" + esc(a.reasons.join(", ")) + "</td></tr>").join("") +
-        "</tbody></table>"
+        "</tbody></table></div>"
       : "<div class='muted'>无乱序异常。</div>";
 
     document.getElementById("funnel-report").innerHTML =
@@ -800,9 +772,11 @@ def render_html(bundle: dict[str, Any], evaluation: dict[str, Any], funnel: dict
 
 
 def write_site(html_text: str, output_path: str | Path) -> dict[str, Any]:
-    """Write self-contained UTF-8 HTML to output_path and return metadata."""
+    """Write the offline HTML and its sibling stylesheet."""
     out = Path(output_path)
     out.parent.mkdir(parents=True, exist_ok=True)
+    css = Path(__file__).with_name("tokens.css").read_text(encoding="utf-8")
+    out.with_name("tokens.css").write_text(css, encoding="utf-8", newline="\n")
     data = html_text.encode("utf-8")
     out.write_bytes(data)
     return {"output_path": str(output_path), "byte_count": len(data)}
